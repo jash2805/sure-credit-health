@@ -1,0 +1,152 @@
+{
+  "as_of": "2026-12-24",
+  "book": "Mumbai retail - credit health desk",
+  "rms": ["A. Fernandes", "S. Rao", "M. Kulkarni", "T. Bhatia"],
+  "customers": [
+    {
+      "id": "SF-1041", "name": "Aarav Shetty", "city": "Mumbai", "segment": "Salaried",
+      "rm": "S. Rao", "since": "2024-11", "product": "Home + personal + auto",
+      "profile": {"income": 150000, "surplus": 12000, "cardLimit": 300000, "cardOutstanding": 246000,
+        "missed": 2, "dpd": "31-60", "lastMiss": 4, "enq": 5, "age": 94, "newAcc": 2, "err": true,
+        "loans": [
+          {"kind": "home", "outstanding": 4500000, "rate": 9.9, "months": 240, "benchmark": 0},
+          {"kind": "personal", "outstanding": 600000, "rate": 18.0, "months": 48, "benchmark": 0},
+          {"kind": "auto", "outstanding": 400000, "rate": 11.2, "months": 36, "benchmark": 0}]},
+      "ops": {"lastContactDays": 34, "openedDays": 214,
+        "states": {"dispute": "stalled", "pay_card": "queued", "refinance": "in_progress", "autopay": "landed"},
+        "stallReason": "Lender has not acknowledged the dispute in 26 days; bureau clock started 18 Dec",
+        "nextAction": "Escalate the dispute to the nodal officer, then re-verify the mark"}
+    },
+    {
+      "id": "SF-1042", "name": "Anjali Menon", "city": "Mumbai", "segment": "Salaried",
+      "rm": "T. Bhatia", "since": "2025-02", "product": "LAP + cards",
+      "profile": {"income": 96000, "surplus": 9000, "cardLimit": 350000, "cardOutstanding": 331000,
+        "missed": 0, "dpd": "none", "lastMiss": 0, "enq": 2, "age": 40, "newAcc": 1, "err": false,
+        "loans": [{"kind": "lap", "outstanding": 2000000, "rate": 11.5, "months": 144, "benchmark": 0}]},
+      "ops": {"lastContactDays": 9, "openedDays": 96,
+        "states": {"pay_card": "in_progress", "refinance": "queued"},
+        "stallReason": "",
+        "nextAction": "Balance-transfer paperwork with the LAP desk; confirm the 30% utilisation plan"}
+    },
+    {
+      "id": "SF-1043", "name": "Nisha Kapoor", "city": "Thane", "segment": "Self-employed",
+      "rm": "M. Kulkarni", "since": "2025-08", "product": "Personal loan + cards",
+      "profile": {"income": 55000, "surplus": 6000, "cardLimit": 60000, "cardOutstanding": 42000,
+        "missed": 1, "dpd": "1-30", "lastMiss": 9, "enq": 4, "age": 26, "newAcc": 2, "err": false,
+        "loans": [{"kind": "personal", "outstanding": 250000, "rate": 16.5, "months": 36, "benchmark": 0}]},
+      "ops": {"lastContactDays": 21, "openedDays": 61,
+        "states": {"pay_card": "queued", "refinance": "queued", "no_new_credit": "in_progress"},
+        "stallReason": "",
+        "nextAction": "First contact call; walk through the card plan and the six-month enquiry freeze"}
+    },
+    {
+      "id": "SF-1044", "name": "Meera Iyer", "city": "Mumbai", "segment": "Salaried",
+      "rm": "S. Rao", "since": "2023-05", "product": "Home + auto",
+      "profile": {"income": 240000, "surplus": 30000, "cardLimit": 600000, "cardOutstanding": 120000,
+        "missed": 0, "dpd": "none", "lastMiss": 0, "enq": 1, "age": 122, "newAcc": 0, "err": false,
+        "loans": [
+          {"kind": "home", "outstanding": 8500000, "rate": 8.6, "months": 216, "benchmark": 0},
+          {"kind": "auto", "outstanding": 600000, "rate": 9.4, "months": 30, "benchmark": 0}]},
+      "ops": {"lastContactDays": 47, "openedDays": 388,
+        "states": {"pay_card": "landed"},
+        "stallReason": "",
+        "nextAction": "Quarterly check-in; candidate for the top-up cross-sell"}
+    },
+    {
+      "id": "SF-1045", "name": "Vikram Nair", "city": "Nashik", "segment": "Self-employed",
+      "rm": "A. Fernandes", "since": "2024-09", "product": "Gold + consumer",
+      "profile": {"income": 120000, "surplus": 14000, "cardLimit": 200000, "cardOutstanding": 191000,
+        "missed": 1, "dpd": "1-30", "lastMiss": 14, "enq": 3, "age": 48, "newAcc": 1, "err": true,
+        "loans": [
+          {"kind": "gold", "outstanding": 300000, "rate": 10.5, "months": 24, "benchmark": 0},
+          {"kind": "consumer", "outstanding": 120000, "rate": 16.0, "months": 18, "benchmark": 0}]},
+      "ops": {"lastContactDays": 38, "openedDays": 142,
+        "states": {"dispute": "queued", "pay_card": "stalled", "autopay": "queued"},
+        "stallReason": "Payment plan agreed but no transfer received in 3 weeks",
+        "nextAction": "Chase the standing instruction; re-send the UPI mandate link"}
+    },
+    {
+      "id": "SF-1046", "name": "Priya Kulkarni", "city": "Mumbai", "segment": "Salaried",
+      "rm": "M. Kulkarni", "since": "2025-06", "product": "Education loan + cards",
+      "profile": {"income": 75000, "surplus": 5000, "cardLimit": 150000, "cardOutstanding": 60000,
+        "missed": 0, "dpd": "none", "lastMiss": 0, "enq": 4, "age": 30, "newAcc": 2, "err": false,
+        "loans": [{"kind": "education", "outstanding": 500000, "rate": 10.5, "months": 60, "benchmark": 0}]},
+      "ops": {"lastContactDays": 12, "openedDays": 74,
+        "states": {"pay_card": "queued", "no_new_credit": "queued"},
+        "stallReason": "",
+        "nextAction": "Explain why four enquiries cost more than the card balance does"}
+    },
+    {
+      "id": "SF-1047", "name": "Rahul Mehta", "city": "Pune", "segment": "Salaried",
+      "rm": "S. Rao", "since": "2024-02", "product": "LAP + cards",
+      "profile": {"income": 85000, "surplus": 8000, "cardLimit": 400000, "cardOutstanding": 372000,
+        "missed": 0, "dpd": "none", "lastMiss": 0, "enq": 1, "age": 72, "newAcc": 1, "err": false,
+        "loans": [{"kind": "lap", "outstanding": 1500000, "rate": 11.75, "months": 120, "benchmark": 0}]},
+      "ops": {"lastContactDays": 26, "openedDays": 188,
+        "states": {"pay_card": "stalled", "refinance": "queued"},
+        "stallReason": "Balance transfer to the card not made; customer asked for a restructure instead",
+        "nextAction": "Offer the 3-month balance split across two statement dates"}
+    },
+    {
+      "id": "SF-1048", "name": "Sneha Joshi", "city": "Mumbai", "segment": "Salaried",
+      "rm": "A. Fernandes", "since": "2025-11", "product": "Personal loan + cards",
+      "profile": {"income": 55000, "surplus": 2000, "cardLimit": 60000, "cardOutstanding": 57000,
+        "missed": 3, "dpd": "90+", "lastMiss": 2, "enq": 8, "age": 12, "newAcc": 4, "err": false,
+        "loans": [{"kind": "personal", "outstanding": 200000, "rate": 22.0, "months": 24, "benchmark": 0}]},
+      "ops": {"lastContactDays": 41, "openedDays": 34,
+        "states": {"pay_card": "stalled", "autopay": "queued", "no_new_credit": "queued"},
+        "stallReason": "No response to three calls and two emails; card still above 90%",
+        "nextAction": "Collections handoff review; do not queue further credit applications"}
+    },
+    {
+      "id": "SF-1049", "name": "Farhan Sheikh", "city": "Thane", "segment": "Self-employed",
+      "rm": "M. Kulkarni", "since": "2023-12", "product": "LAP + auto",
+      "profile": {"income": 140000, "surplus": 16000, "cardLimit": 250000, "cardOutstanding": 150000,
+        "missed": 1, "dpd": "31-60", "lastMiss": 20, "enq": 2, "age": 84, "newAcc": 0, "err": true,
+        "loans": [
+          {"kind": "lap", "outstanding": 3500000, "rate": 10.2, "months": 156, "benchmark": 0},
+          {"kind": "auto", "outstanding": 500000, "rate": 9.8, "months": 42, "benchmark": 0}]},
+      "ops": {"lastContactDays": 16, "openedDays": 296,
+        "states": {"dispute": "in_progress", "refinance": "in_progress"},
+        "stallReason": "",
+        "nextAction": "Bureau reply due 3 Jan; hold the refinance quote until the file clears"}
+    },
+    {
+      "id": "SF-1050", "name": "Divya Pillai", "city": "Mumbai", "segment": "Salaried",
+      "rm": "T. Bhatia", "since": "2025-03", "product": "Auto + consumer",
+      "profile": {"income": 110000, "surplus": 11000, "cardLimit": 300000, "cardOutstanding": 255000,
+        "missed": 0, "dpd": "none", "lastMiss": 0, "enq": 1, "age": 66, "newAcc": 1, "err": false,
+        "loans": [
+          {"kind": "auto", "outstanding": 700000, "rate": 9.9, "months": 54, "benchmark": 0},
+          {"kind": "consumer", "outstanding": 80000, "rate": 15.0, "months": 12, "benchmark": 0}]},
+      "ops": {"lastContactDays": 5, "openedDays": 112,
+        "states": {"pay_card": "in_progress", "refinance": "queued"},
+        "stallReason": "",
+        "nextAction": "Utilisation moving 85% to 62%; confirm the second payment lands before the 16 Jan statement"}
+    },
+    {
+      "id": "SF-1051", "name": "Nikhil Bhatt", "city": "Pune", "segment": "Salaried",
+      "rm": "A. Fernandes", "since": "2023-08", "product": "Home loan",
+      "profile": {"income": 90000, "surplus": 9000, "cardLimit": 120000, "cardOutstanding": 30000,
+        "missed": 0, "dpd": "none", "lastMiss": 0, "enq": 0, "age": 101, "newAcc": 0, "err": false,
+        "loans": [{"kind": "home", "outstanding": 4500000, "rate": 8.9, "months": 264, "benchmark": 0}]},
+      "ops": {"lastContactDays": 58, "openedDays": 402,
+        "states": {"pay_card": "landed"},
+        "stallReason": "",
+        "nextAction": "Score is stable; only the annual review is outstanding"}
+    },
+    {
+      "id": "SF-1052", "name": "Ritu Agarwal", "city": "Mumbai", "segment": "Self-employed",
+      "rm": "T. Bhatia", "since": "2024-07", "product": "Personal + gold",
+      "profile": {"income": 160000, "surplus": 9000, "cardLimit": 400000, "cardOutstanding": 360000,
+        "missed": 2, "dpd": "61-90", "lastMiss": 6, "enq": 5, "age": 54, "newAcc": 2, "err": true,
+        "loans": [
+          {"kind": "personal", "outstanding": 600000, "rate": 17.5, "months": 42, "benchmark": 0},
+          {"kind": "gold", "outstanding": 200000, "rate": 9.6, "months": 18, "benchmark": 0}]},
+      "ops": {"lastContactDays": 29, "openedDays": 168,
+        "states": {"dispute": "queued", "pay_card": "stalled", "refinance": "queued", "autopay": "landed"},
+        "stallReason": "Customer disputes the 61-90 bucket but has not sent the lender statement",
+        "nextAction": "Collect the statement; the dispute cannot be filed without it"}
+    }
+  ]
+}

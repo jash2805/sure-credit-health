@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Secrets and local config
+.env
+.env.local
+
+# Local database and logs
+*.sqlite
+*.sqlite3
+*.db
+pgdata/
+*.log
+
+# OS
+.DS_Store
